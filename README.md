@@ -20,7 +20,7 @@ Transfer 使用自己的 programmer HEX／ELF。測試不需要 App BIN，且未
 
 ## 完整指南
 
-[Markdown](docs/PROJECT_GUIDE.md) · [離線 HTML](docs/PROJECT_GUIDE.html) · [PDF](docs/PROJECT_GUIDE.pdf)
+完整指南以繁體中文提供：[Markdown](docs/PROJECT_GUIDE.md) · [離線 HTML](docs/PROJECT_GUIDE.html) · [PDF](docs/PROJECT_GUIDE.pdf)
 
 - [接線與供電](docs/PROJECT_GUIDE.html#接線與供電)
 - [Boot mode 與版載 J-Link](docs/PROJECT_GUIDE.html#Boot-mode-與版載-J-Link)
@@ -28,8 +28,8 @@ Transfer 使用自己的 programmer HEX／ELF。測試不需要 App BIN，且未
 
 配對工程：`Sample_Project_RA6M3_ISP_Boot_loader_I2C`、`Sample_Project_RA6M3_ISP_Boot_loader_I2C_app`。獨立傳輸工程：`Sample_Project_RA6M3_I2C_Slave_Transfer`。
 
-J16 保持開路以執行使用者 Flash。J10 DEBUG USB 提供版載 J-Link／SWD 燒錄。
-SCI7 Log 使用 J23 上的獨立 3.3 V 相容 USB-UART，與除錯連線分開。
+- 一般 Flash 執行時，J16 保持開路。J10 DEBUG USB 提供版載 J-Link／SWD 燒錄。
+- SCI7 Log 使用獨立、相容 3.3 V 的 USB-UART adapter，連接 J23，與 debug 連線分開。
 
 ## UART terminal 與 ALIVE
 
@@ -67,3 +67,5 @@ SCI7 Log 使用 J23 上的獨立 3.3 V 相容 USB-UART，與除錯連線分開�
 - 配對 Boot/App 通過 23,044-byte 正式 App 與 64 / 128 / 256 / 512 / 1024 / 1952 KiB 測試映像，皆確認 END CRC、APP_READY 與完整 256-byte installed metadata。
 - Host counter assessment 保留 UNAVAILABLE。診斷 `LOG_DROP` 代表有界文字輸出遺失，不能據此認定 I2C 二進位封包遺失。
 - [量測、來源識別與結果限制](https://released.github.io/slide_boot_loader_for_RA6/experiments.html#ra6m3-i2c-update-measurements)。
+
+[IDE 設定與特殊檔案操作](https://released.github.io/slide_boot_loader_for_RA6/ide-settings.html#ide-ra6m3)

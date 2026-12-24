@@ -68,3 +68,5 @@ SCI7 Log uses a separate 3.3-V-compatible USB-UART adapter on J23; it is indepen
 - The paired Boot/App passed the 23,044-byte default App and 64 / 128 / 256 / 512 / 1024 / 1952 KiB test images, including END CRC, APP_READY and all 256 installed metadata bytes.
 - Host counter assessment remains UNAVAILABLE. Diagnostic `LOG_DROP` indicates bounded text output loss and does not establish binary I2C packet loss.
 - [Measurements, source identifiers and result limits](https://released.github.io/slide_boot_loader_for_RA6/experiments.html#ra6m3-i2c-update-measurements).
+
+[IDE settings and special-file operations](https://released.github.io/slide_boot_loader_for_RA6/ide-settings.html#ide-ra6m3)
